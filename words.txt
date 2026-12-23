@@ -1,0 +1,16 @@
+cat
+dog
+list
+person
+alien
+shop
+gta6
+hello
+person
+gta6
+dog
+goodbye
+bob
+alice
+Python
+python
